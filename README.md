@@ -8,7 +8,7 @@ analysis for the five-part assignment based on the VS labels paper.
 
 | Question | Description | Folder |
 |---|---|---|
-| **Q1 — Reproduction** | Reproduce paper's core result: one-hot vs. VS labels | [`Q1/Q1 (Reproduction Task)/`](<./Q1/Q1 (Reproduction Task)>) |
+| **Q1 — Reproduction** | Reproduce paper's core result: one-hot vs. VS labels | [`ISML Assignment - 2027 Q1/Q1 (Reproduction Task)/`](<./Q1/Q1 (Reproduction Task)>) |
 | **Q1 — Shrinking** | Shrink ResNeXt-29 (width/depth) — smallest model without major accuracy loss | [`Q1/Q1 (Shrinking Task)/`](<./Q1/Q1 (Shrinking Task)>) |
 | **Q2** | Original ablation: does VS improve representations, or is it generic regularization? | [`Q2/`](./Q2) |
 | **Q3** | Ablation on number of virtual classes (V = 5, 10, 20) | [`Q3/`](./Q3) |
