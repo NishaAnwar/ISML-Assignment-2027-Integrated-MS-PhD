@@ -1,0 +1,483 @@
+========================================================================================================
+args: Namespace(model_name='resnext-29_2x64d', dataset='cifar10', batch_size=128, optim='SGD', weight_decay=0.0001, lr=0.1, momentum=0.9, epochs=60, schedule=[40, 60], gamma=0.1, no_cuda=False, model_dir='/content/out/onehot', gpuid=0, seed=1, log_interval=100, training_method='clean', resume_epoch=-1, alpha=0.0, sub_alpha=-1, v_classes=0, add_noise=False, v_type='u', vs_warmup=0, teacher_model_name='wrn-34-10', teacher_cpt_file='', distill_type='real', teacher_v_classes=10, d_alpha=1.0, temp=30.0, use_mixup=False, mixup_prob=-1, use_randaug=False, magnitude=9, gpus=[], T_0=10, T_mult=2)
+========================================================================================================
+Train Epoch: 1, Training progress: 0.0% [0/391], Loss: 2.5297305583953857
+Train Epoch: 1, Training progress: 25.58% [100/391], Loss: 2.0874414443969727
+Train Epoch: 1, Training progress: 51.15% [200/391], Loss: 1.9028053283691406
+Train Epoch: 1, Training progress: 76.73% [300/391], Loss: 1.8075933456420898
+Train Epoch: 1, Training progress: 99.74% [390/391], Loss: 1.5520269870758057
+Epoch 1, Time 226.32388067245483, LR: 0.1, Loss: 1.5520269870758057, Training nat acc: 26.466, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 38.07, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.3978577256202698, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 2, Training progress: 0.0% [0/391], Loss: 1.594517469406128
+Train Epoch: 2, Training progress: 25.58% [100/391], Loss: 1.7802691459655762
+Train Epoch: 2, Training progress: 51.15% [200/391], Loss: 1.6316289901733398
+Train Epoch: 2, Training progress: 76.73% [300/391], Loss: 1.5225260257720947
+Train Epoch: 2, Training progress: 99.74% [390/391], Loss: 1.5190829038619995
+Epoch 2, Time 206.67024397850037, LR: 0.1, Loss: 1.5190829038619995, Training nat acc: 41.262, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 47.4, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.5048860311508179, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 3, Training progress: 0.0% [0/391], Loss: 1.4343043565750122
+Train Epoch: 3, Training progress: 25.58% [100/391], Loss: 1.5068913698196411
+Train Epoch: 3, Training progress: 51.15% [200/391], Loss: 1.3686449527740479
+Train Epoch: 3, Training progress: 76.73% [300/391], Loss: 1.500020980834961
+Train Epoch: 3, Training progress: 99.74% [390/391], Loss: 1.0078115463256836
+Epoch 3, Time 206.77002668380737, LR: 0.1, Loss: 1.0078115463256836, Training nat acc: 49.104, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 50.55, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.6311521530151367, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 4, Training progress: 0.0% [0/391], Loss: 1.3880925178527832
+Train Epoch: 4, Training progress: 25.58% [100/391], Loss: 1.378896951675415
+Train Epoch: 4, Training progress: 51.15% [200/391], Loss: 1.0513993501663208
+Train Epoch: 4, Training progress: 76.73% [300/391], Loss: 1.217219352722168
+Train Epoch: 4, Training progress: 99.74% [390/391], Loss: 0.9448035359382629
+Epoch 4, Time 206.22777700424194, LR: 0.1, Loss: 0.9448035359382629, Training nat acc: 57.852000000000004, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 63.2, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.670531690120697, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 5, Training progress: 0.0% [0/391], Loss: 1.0385531187057495
+Train Epoch: 5, Training progress: 25.58% [100/391], Loss: 0.8940178155899048
+Train Epoch: 5, Training progress: 51.15% [200/391], Loss: 0.971735954284668
+Train Epoch: 5, Training progress: 76.73% [300/391], Loss: 0.8936610221862793
+Train Epoch: 5, Training progress: 99.74% [390/391], Loss: 1.001035451889038
+Epoch 5, Time 206.02644777297974, LR: 0.1, Loss: 1.001035451889038, Training nat acc: 63.56, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 65.29, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.7485547065734863, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 6, Training progress: 0.0% [0/391], Loss: 0.8831678628921509
+Train Epoch: 6, Training progress: 25.58% [100/391], Loss: 0.9144747257232666
+Train Epoch: 6, Training progress: 51.15% [200/391], Loss: 0.8036463856697083
+Train Epoch: 6, Training progress: 76.73% [300/391], Loss: 0.9263808131217957
+Train Epoch: 6, Training progress: 99.74% [390/391], Loss: 0.8469257354736328
+Epoch 6, Time 205.966717004776, LR: 0.1, Loss: 0.8469257354736328, Training nat acc: 67.754, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 67.23, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.7757288813591003, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 7, Training progress: 0.0% [0/391], Loss: 0.7673135995864868
+Train Epoch: 7, Training progress: 25.58% [100/391], Loss: 0.8930702209472656
+Train Epoch: 7, Training progress: 51.15% [200/391], Loss: 0.9301322102546692
+Train Epoch: 7, Training progress: 76.73% [300/391], Loss: 0.745897650718689
+Train Epoch: 7, Training progress: 99.74% [390/391], Loss: 0.9950941205024719
+Epoch 7, Time 205.95376825332642, LR: 0.1, Loss: 0.9950941205024719, Training nat acc: 70.822, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 69.04, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.783608615398407, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 8, Training progress: 0.0% [0/391], Loss: 0.8390865921974182
+Train Epoch: 8, Training progress: 25.58% [100/391], Loss: 0.8561888933181763
+Train Epoch: 8, Training progress: 51.15% [200/391], Loss: 0.8671549558639526
+Train Epoch: 8, Training progress: 76.73% [300/391], Loss: 0.8732278347015381
+Train Epoch: 8, Training progress: 99.74% [390/391], Loss: 0.862557053565979
+Epoch 8, Time 206.41297125816345, LR: 0.1, Loss: 0.862557053565979, Training nat acc: 73.504, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 71.89, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8206847310066223, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 9, Training progress: 0.0% [0/391], Loss: 0.6186833381652832
+Train Epoch: 9, Training progress: 25.58% [100/391], Loss: 0.7741411924362183
+Train Epoch: 9, Training progress: 51.15% [200/391], Loss: 0.6008206605911255
+Train Epoch: 9, Training progress: 76.73% [300/391], Loss: 0.6483796834945679
+Train Epoch: 9, Training progress: 99.74% [390/391], Loss: 0.6802366971969604
+Epoch 9, Time 206.96663880348206, LR: 0.1, Loss: 0.6802366971969604, Training nat acc: 75.466, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 76.35, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8284596800804138, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 10, Training progress: 0.0% [0/391], Loss: 0.73891282081604
+Train Epoch: 10, Training progress: 25.58% [100/391], Loss: 0.745752215385437
+Train Epoch: 10, Training progress: 51.15% [200/391], Loss: 0.6231594085693359
+Train Epoch: 10, Training progress: 76.73% [300/391], Loss: 0.5713317394256592
+Train Epoch: 10, Training progress: 99.74% [390/391], Loss: 0.6394745707511902
+Epoch 10, Time 207.09520745277405, LR: 0.1, Loss: 0.6394745707511902, Training nat acc: 77.45400000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 77.48, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8214380145072937, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 11, Training progress: 0.0% [0/391], Loss: 0.5557757616043091
+Train Epoch: 11, Training progress: 25.58% [100/391], Loss: 0.43619218468666077
+Train Epoch: 11, Training progress: 51.15% [200/391], Loss: 0.5907856225967407
+Train Epoch: 11, Training progress: 76.73% [300/391], Loss: 0.6244902610778809
+Train Epoch: 11, Training progress: 99.74% [390/391], Loss: 0.58875972032547
+Epoch 11, Time 206.63067507743835, LR: 0.1, Loss: 0.58875972032547, Training nat acc: 78.67, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 79.57, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8618489503860474, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 12, Training progress: 0.0% [0/391], Loss: 0.578631579875946
+Train Epoch: 12, Training progress: 25.58% [100/391], Loss: 0.6017040610313416
+Train Epoch: 12, Training progress: 51.15% [200/391], Loss: 0.7723574638366699
+Train Epoch: 12, Training progress: 76.73% [300/391], Loss: 0.726962685585022
+Train Epoch: 12, Training progress: 99.74% [390/391], Loss: 0.5216072201728821
+Epoch 12, Time 207.21801829338074, LR: 0.1, Loss: 0.5216072201728821, Training nat acc: 80.32000000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 78.81, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8680750727653503, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 13, Training progress: 0.0% [0/391], Loss: 0.3844262361526489
+Train Epoch: 13, Training progress: 25.58% [100/391], Loss: 0.45865732431411743
+Train Epoch: 13, Training progress: 51.15% [200/391], Loss: 0.358905553817749
+Train Epoch: 13, Training progress: 76.73% [300/391], Loss: 0.5788580179214478
+Train Epoch: 13, Training progress: 99.74% [390/391], Loss: 0.4792404770851135
+Epoch 13, Time 206.73999214172363, LR: 0.1, Loss: 0.4792404770851135, Training nat acc: 81.652, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 79.49000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8858016729354858, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 14, Training progress: 0.0% [0/391], Loss: 0.4165744483470917
+Train Epoch: 14, Training progress: 25.58% [100/391], Loss: 0.5065230131149292
+Train Epoch: 14, Training progress: 51.15% [200/391], Loss: 0.5870965123176575
+Train Epoch: 14, Training progress: 76.73% [300/391], Loss: 0.5237399339675903
+Train Epoch: 14, Training progress: 99.74% [390/391], Loss: 0.5273876190185547
+Epoch 14, Time 207.07795977592468, LR: 0.1, Loss: 0.5273876190185547, Training nat acc: 82.704, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 80.49, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8869860768318176, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 15, Training progress: 0.0% [0/391], Loss: 0.40688756108283997
+Train Epoch: 15, Training progress: 25.58% [100/391], Loss: 0.5344289541244507
+Train Epoch: 15, Training progress: 51.15% [200/391], Loss: 0.40395689010620117
+Train Epoch: 15, Training progress: 76.73% [300/391], Loss: 0.41606786847114563
+Train Epoch: 15, Training progress: 99.74% [390/391], Loss: 0.7170794606208801
+Epoch 15, Time 206.79885601997375, LR: 0.1, Loss: 0.7170794606208801, Training nat acc: 83.53399999999999, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 80.72, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.884382963180542, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 16, Training progress: 0.0% [0/391], Loss: 0.39551350474357605
+Train Epoch: 16, Training progress: 25.58% [100/391], Loss: 0.40208694338798523
+Train Epoch: 16, Training progress: 51.15% [200/391], Loss: 0.4179390072822571
+Train Epoch: 16, Training progress: 76.73% [300/391], Loss: 0.5582317113876343
+Train Epoch: 16, Training progress: 99.74% [390/391], Loss: 0.6211523413658142
+Epoch 16, Time 206.7188422679901, LR: 0.1, Loss: 0.6211523413658142, Training nat acc: 84.24000000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 80.71000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9019798040390015, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 17, Training progress: 0.0% [0/391], Loss: 0.2969285845756531
+Train Epoch: 17, Training progress: 25.58% [100/391], Loss: 0.4453420341014862
+Train Epoch: 17, Training progress: 51.15% [200/391], Loss: 0.38645684719085693
+Train Epoch: 17, Training progress: 76.73% [300/391], Loss: 0.4686235785484314
+Train Epoch: 17, Training progress: 99.74% [390/391], Loss: 0.5029351115226746
+Epoch 17, Time 206.49154829978943, LR: 0.1, Loss: 0.5029351115226746, Training nat acc: 85.09, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 81.27, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8948957920074463, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 18, Training progress: 0.0% [0/391], Loss: 0.587751030921936
+Train Epoch: 18, Training progress: 25.58% [100/391], Loss: 0.6629405617713928
+Train Epoch: 18, Training progress: 51.15% [200/391], Loss: 0.44839513301849365
+Train Epoch: 18, Training progress: 76.73% [300/391], Loss: 0.3974720537662506
+Train Epoch: 18, Training progress: 99.74% [390/391], Loss: 0.47963330149650574
+Epoch 18, Time 206.22203540802002, LR: 0.1, Loss: 0.47963330149650574, Training nat acc: 85.612, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 80.52, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8944442272186279, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 19, Training progress: 0.0% [0/391], Loss: 0.4597301483154297
+Train Epoch: 19, Training progress: 25.58% [100/391], Loss: 0.28602540493011475
+Train Epoch: 19, Training progress: 51.15% [200/391], Loss: 0.5370883941650391
+Train Epoch: 19, Training progress: 76.73% [300/391], Loss: 0.43110936880111694
+Train Epoch: 19, Training progress: 99.74% [390/391], Loss: 0.3496115207672119
+Epoch 19, Time 206.2568736076355, LR: 0.1, Loss: 0.3496115207672119, Training nat acc: 86.44800000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 82.62, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9058214426040649, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 20, Training progress: 0.0% [0/391], Loss: 0.4263114333152771
+Train Epoch: 20, Training progress: 25.58% [100/391], Loss: 0.364708811044693
+Train Epoch: 20, Training progress: 51.15% [200/391], Loss: 0.4283222556114197
+Train Epoch: 20, Training progress: 76.73% [300/391], Loss: 0.5386800765991211
+Train Epoch: 20, Training progress: 99.74% [390/391], Loss: 0.4727083146572113
+Epoch 20, Time 207.18867421150208, LR: 0.1, Loss: 0.4727083146572113, Training nat acc: 87.20400000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 82.1, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.8946998119354248, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 21, Training progress: 0.0% [0/391], Loss: 0.3818199038505554
+Train Epoch: 21, Training progress: 25.58% [100/391], Loss: 0.30384165048599243
+Train Epoch: 21, Training progress: 51.15% [200/391], Loss: 0.4857051372528076
+Train Epoch: 21, Training progress: 76.73% [300/391], Loss: 0.43438148498535156
+Train Epoch: 21, Training progress: 99.74% [390/391], Loss: 0.3271477520465851
+Epoch 21, Time 207.01591444015503, LR: 0.1, Loss: 0.3271477520465851, Training nat acc: 87.05199999999999, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 83.28999999999999, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9068828821182251, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 22, Training progress: 0.0% [0/391], Loss: 0.4573569893836975
+Train Epoch: 22, Training progress: 25.58% [100/391], Loss: 0.360806405544281
+Train Epoch: 22, Training progress: 51.15% [200/391], Loss: 0.27805107831954956
+Train Epoch: 22, Training progress: 76.73% [300/391], Loss: 0.3700685203075409
+Train Epoch: 22, Training progress: 99.74% [390/391], Loss: 0.4149942398071289
+Epoch 22, Time 206.98812556266785, LR: 0.1, Loss: 0.4149942398071289, Training nat acc: 88.336, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 82.78, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9093596339225769, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 23, Training progress: 0.0% [0/391], Loss: 0.22852544486522675
+Train Epoch: 23, Training progress: 25.58% [100/391], Loss: 0.34465789794921875
+Train Epoch: 23, Training progress: 51.15% [200/391], Loss: 0.34270280599594116
+Train Epoch: 23, Training progress: 76.73% [300/391], Loss: 0.35507702827453613
+Train Epoch: 23, Training progress: 99.74% [390/391], Loss: 0.37600967288017273
+Epoch 23, Time 207.17411994934082, LR: 0.1, Loss: 0.37600967288017273, Training nat acc: 88.68, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 82.69, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9113854169845581, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 24, Training progress: 0.0% [0/391], Loss: 0.5292032361030579
+Train Epoch: 24, Training progress: 25.58% [100/391], Loss: 0.2404250204563141
+Train Epoch: 24, Training progress: 51.15% [200/391], Loss: 0.2830241918563843
+Train Epoch: 24, Training progress: 76.73% [300/391], Loss: 0.3324393928050995
+Train Epoch: 24, Training progress: 99.74% [390/391], Loss: 0.27806562185287476
+Epoch 24, Time 206.6791114807129, LR: 0.1, Loss: 0.27806562185287476, Training nat acc: 89.03, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.07000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9212573170661926, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 25, Training progress: 0.0% [0/391], Loss: 0.3134543001651764
+Train Epoch: 25, Training progress: 25.58% [100/391], Loss: 0.3582843542098999
+Train Epoch: 25, Training progress: 51.15% [200/391], Loss: 0.4358171224594116
+Train Epoch: 25, Training progress: 76.73% [300/391], Loss: 0.28025802969932556
+Train Epoch: 25, Training progress: 99.74% [390/391], Loss: 0.3373243510723114
+Epoch 25, Time 206.8252227306366, LR: 0.1, Loss: 0.3373243510723114, Training nat acc: 89.24, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 83.48, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9228328466415405, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 26, Training progress: 0.0% [0/391], Loss: 0.3964412212371826
+Train Epoch: 26, Training progress: 25.58% [100/391], Loss: 0.32114315032958984
+Train Epoch: 26, Training progress: 51.15% [200/391], Loss: 0.32512709498405457
+Train Epoch: 26, Training progress: 76.73% [300/391], Loss: 0.2005431056022644
+Train Epoch: 26, Training progress: 99.74% [390/391], Loss: 0.4928238093852997
+Epoch 26, Time 206.06200098991394, LR: 0.1, Loss: 0.4928238093852997, Training nat acc: 89.80799999999999, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 83.36, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9284296631813049, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 27, Training progress: 0.0% [0/391], Loss: 0.2641212046146393
+Train Epoch: 27, Training progress: 25.58% [100/391], Loss: 0.3171883523464203
+Train Epoch: 27, Training progress: 51.15% [200/391], Loss: 0.31589627265930176
+Train Epoch: 27, Training progress: 76.73% [300/391], Loss: 0.35102537274360657
+Train Epoch: 27, Training progress: 99.74% [390/391], Loss: 0.30245885252952576
+Epoch 27, Time 206.13053250312805, LR: 0.1, Loss: 0.30245885252952576, Training nat acc: 90.48, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.25, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9259999394416809, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 28, Training progress: 0.0% [0/391], Loss: 0.26081234216690063
+Train Epoch: 28, Training progress: 25.58% [100/391], Loss: 0.4149755835533142
+Train Epoch: 28, Training progress: 51.15% [200/391], Loss: 0.3645535707473755
+Train Epoch: 28, Training progress: 76.73% [300/391], Loss: 0.25799286365509033
+Train Epoch: 28, Training progress: 99.74% [390/391], Loss: 0.19665294885635376
+Epoch 28, Time 206.97001433372498, LR: 0.1, Loss: 0.19665294885635376, Training nat acc: 90.984, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.5, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9278442859649658, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 29, Training progress: 0.0% [0/391], Loss: 0.17026907205581665
+Train Epoch: 29, Training progress: 25.58% [100/391], Loss: 0.23432685434818268
+Train Epoch: 29, Training progress: 51.15% [200/391], Loss: 0.3288497030735016
+Train Epoch: 29, Training progress: 76.73% [300/391], Loss: 0.2809380888938904
+Train Epoch: 29, Training progress: 99.74% [390/391], Loss: 0.3793635964393616
+Epoch 29, Time 205.88150191307068, LR: 0.1, Loss: 0.3793635964393616, Training nat acc: 91.512, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 83.1, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9293709993362427, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 30, Training progress: 0.0% [0/391], Loss: 0.33845362067222595
+Train Epoch: 30, Training progress: 25.58% [100/391], Loss: 0.22146087884902954
+Train Epoch: 30, Training progress: 51.15% [200/391], Loss: 0.2586502730846405
+Train Epoch: 30, Training progress: 76.73% [300/391], Loss: 0.28149330615997314
+Train Epoch: 30, Training progress: 99.74% [390/391], Loss: 0.25228580832481384
+Epoch 30, Time 206.26064229011536, LR: 0.1, Loss: 0.25228580832481384, Training nat acc: 91.79, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 81.85, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9280461072921753, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 31, Training progress: 0.0% [0/391], Loss: 0.21997997164726257
+Train Epoch: 31, Training progress: 25.58% [100/391], Loss: 0.18031904101371765
+Train Epoch: 31, Training progress: 51.15% [200/391], Loss: 0.2950229048728943
+Train Epoch: 31, Training progress: 76.73% [300/391], Loss: 0.21828636527061462
+Train Epoch: 31, Training progress: 99.74% [390/391], Loss: 0.21802206337451935
+Epoch 31, Time 206.60827040672302, LR: 0.1, Loss: 0.21802206337451935, Training nat acc: 92.47800000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.47, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9378107786178589, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 32, Training progress: 0.0% [0/391], Loss: 0.25800374150276184
+Train Epoch: 32, Training progress: 25.58% [100/391], Loss: 0.24238628149032593
+Train Epoch: 32, Training progress: 51.15% [200/391], Loss: 0.335524320602417
+Train Epoch: 32, Training progress: 76.73% [300/391], Loss: 0.1976403295993805
+Train Epoch: 32, Training progress: 99.74% [390/391], Loss: 0.23739385604858398
+Epoch 32, Time 206.79168152809143, LR: 0.1, Loss: 0.23739385604858398, Training nat acc: 92.374, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 86.67, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9374278783798218, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 33, Training progress: 0.0% [0/391], Loss: 0.22858482599258423
+Train Epoch: 33, Training progress: 25.58% [100/391], Loss: 0.409588098526001
+Train Epoch: 33, Training progress: 51.15% [200/391], Loss: 0.23659156262874603
+Train Epoch: 33, Training progress: 76.73% [300/391], Loss: 0.28530603647232056
+Train Epoch: 33, Training progress: 99.74% [390/391], Loss: 0.32389575242996216
+Epoch 33, Time 206.9884479045868, LR: 0.1, Loss: 0.32389575242996216, Training nat acc: 92.682, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.38, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9359093308448792, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 34, Training progress: 0.0% [0/391], Loss: 0.2607499659061432
+Train Epoch: 34, Training progress: 25.58% [100/391], Loss: 0.282620906829834
+Train Epoch: 34, Training progress: 51.15% [200/391], Loss: 0.2893795073032379
+Train Epoch: 34, Training progress: 76.73% [300/391], Loss: 0.2687584161758423
+Train Epoch: 34, Training progress: 99.74% [390/391], Loss: 0.21084217727184296
+Epoch 34, Time 206.757896900177, LR: 0.1, Loss: 0.21084217727184296, Training nat acc: 93.208, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 88.17, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9388958215713501, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 35, Training progress: 0.0% [0/391], Loss: 0.26107507944107056
+Train Epoch: 35, Training progress: 25.58% [100/391], Loss: 0.30868810415267944
+Train Epoch: 35, Training progress: 51.15% [200/391], Loss: 0.3115582764148712
+Train Epoch: 35, Training progress: 76.73% [300/391], Loss: 0.14929965138435364
+Train Epoch: 35, Training progress: 99.74% [390/391], Loss: 0.2982904613018036
+Epoch 35, Time 207.15596532821655, LR: 0.1, Loss: 0.2982904613018036, Training nat acc: 93.016, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.96000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9382839798927307, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 36, Training progress: 0.0% [0/391], Loss: 0.24678730964660645
+Train Epoch: 36, Training progress: 25.58% [100/391], Loss: 0.14565135538578033
+Train Epoch: 36, Training progress: 51.15% [200/391], Loss: 0.237932950258255
+Train Epoch: 36, Training progress: 76.73% [300/391], Loss: 0.2122565656900406
+Train Epoch: 36, Training progress: 99.74% [390/391], Loss: 0.29636943340301514
+Epoch 36, Time 206.56078815460205, LR: 0.1, Loss: 0.29636943340301514, Training nat acc: 93.438, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 87.39, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9389752745628357, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 37, Training progress: 0.0% [0/391], Loss: 0.18008291721343994
+Train Epoch: 37, Training progress: 25.58% [100/391], Loss: 0.23804840445518494
+Train Epoch: 37, Training progress: 51.15% [200/391], Loss: 0.32859086990356445
+Train Epoch: 37, Training progress: 76.73% [300/391], Loss: 0.25299710035324097
+Train Epoch: 37, Training progress: 99.74% [390/391], Loss: 0.23890283703804016
+Epoch 37, Time 206.7484266757965, LR: 0.1, Loss: 0.23890283703804016, Training nat acc: 93.272, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.99, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9430392980575562, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 38, Training progress: 0.0% [0/391], Loss: 0.2250867784023285
+Train Epoch: 38, Training progress: 25.58% [100/391], Loss: 0.1603838950395584
+Train Epoch: 38, Training progress: 51.15% [200/391], Loss: 0.14699774980545044
+Train Epoch: 38, Training progress: 76.73% [300/391], Loss: 0.2751697301864624
+Train Epoch: 38, Training progress: 99.74% [390/391], Loss: 0.2210351973772049
+Epoch 38, Time 206.93635392189026, LR: 0.1, Loss: 0.2210351973772049, Training nat acc: 94.192, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 85.88, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9430238008499146, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 39, Training progress: 0.0% [0/391], Loss: 0.1981012523174286
+Train Epoch: 39, Training progress: 25.58% [100/391], Loss: 0.2311268001794815
+Train Epoch: 39, Training progress: 51.15% [200/391], Loss: 0.2312464416027069
+Train Epoch: 39, Training progress: 76.73% [300/391], Loss: 0.21980907022953033
+Train Epoch: 39, Training progress: 99.74% [390/391], Loss: 0.2085982859134674
+Epoch 39, Time 206.88880467414856, LR: 0.1, Loss: 0.2085982859134674, Training nat acc: 94.136, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 87.45, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9451960325241089, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 40, Training progress: 0.0% [0/391], Loss: 0.1790453940629959
+Train Epoch: 40, Training progress: 25.58% [100/391], Loss: 0.2272738218307495
+Train Epoch: 40, Training progress: 51.15% [200/391], Loss: 0.21889349818229675
+Train Epoch: 40, Training progress: 76.73% [300/391], Loss: 0.211828351020813
+Train Epoch: 40, Training progress: 99.74% [390/391], Loss: 0.19870397448539734
+Epoch 40, Time 206.72414636611938, LR: 0.1, Loss: 0.19870397448539734, Training nat acc: 94.43599999999999, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 87.31, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9403073787689209, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 41, Training progress: 0.0% [0/391], Loss: 0.18996156752109528
+Train Epoch: 41, Training progress: 25.58% [100/391], Loss: 0.15698687732219696
+Train Epoch: 41, Training progress: 51.15% [200/391], Loss: 0.22880929708480835
+Train Epoch: 41, Training progress: 76.73% [300/391], Loss: 0.20834505558013916
+Train Epoch: 41, Training progress: 99.74% [390/391], Loss: 0.19756926596164703
+Epoch 41, Time 206.33844685554504, LR: 0.010000000000000002, Loss: 0.19756926596164703, Training nat acc: 94.95, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 87.69, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9487946033477783, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 42, Training progress: 0.0% [0/391], Loss: 0.2569747269153595
+Train Epoch: 42, Training progress: 25.58% [100/391], Loss: 0.06814984232187271
+Train Epoch: 42, Training progress: 51.15% [200/391], Loss: 0.09627846628427505
+Train Epoch: 42, Training progress: 76.73% [300/391], Loss: 0.039462365210056305
+Train Epoch: 42, Training progress: 99.74% [390/391], Loss: 0.11148802191019058
+Epoch 42, Time 206.36908888816833, LR: 0.010000000000000002, Loss: 0.11148802191019058, Training nat acc: 97.014, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 91.47, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9623950123786926, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 43, Training progress: 0.0% [0/391], Loss: 0.10464976727962494
+Train Epoch: 43, Training progress: 25.58% [100/391], Loss: 0.09684548527002335
+Train Epoch: 43, Training progress: 51.15% [200/391], Loss: 0.06576956808567047
+Train Epoch: 43, Training progress: 76.73% [300/391], Loss: 0.1182563528418541
+Train Epoch: 43, Training progress: 99.74% [390/391], Loss: 0.11397742480039597
+Epoch 43, Time 206.50851440429688, LR: 0.010000000000000002, Loss: 0.11397742480039597, Training nat acc: 98.05, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 91.66, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9651156663894653, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 44, Training progress: 0.0% [0/391], Loss: 0.07696783542633057
+Train Epoch: 44, Training progress: 25.58% [100/391], Loss: 0.059548527002334595
+Train Epoch: 44, Training progress: 51.15% [200/391], Loss: 0.11478345841169357
+Train Epoch: 44, Training progress: 76.73% [300/391], Loss: 0.11367683857679367
+Train Epoch: 44, Training progress: 99.74% [390/391], Loss: 0.10359314829111099
+Epoch 44, Time 206.5336992740631, LR: 0.010000000000000002, Loss: 0.10359314829111099, Training nat acc: 98.47200000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.13, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9670328497886658, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 45, Training progress: 0.0% [0/391], Loss: 0.0622306689620018
+Train Epoch: 45, Training progress: 25.58% [100/391], Loss: 0.0513484850525856
+Train Epoch: 45, Training progress: 51.15% [200/391], Loss: 0.05610816180706024
+Train Epoch: 45, Training progress: 76.73% [300/391], Loss: 0.041918665170669556
+Train Epoch: 45, Training progress: 99.74% [390/391], Loss: 0.08236206322908401
+Epoch 45, Time 206.60789513587952, LR: 0.010000000000000002, Loss: 0.08236206322908401, Training nat acc: 98.772, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.04, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9693658947944641, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 46, Training progress: 0.0% [0/391], Loss: 0.029315700754523277
+Train Epoch: 46, Training progress: 25.58% [100/391], Loss: 0.0575450137257576
+Train Epoch: 46, Training progress: 51.15% [200/391], Loss: 0.05449873208999634
+Train Epoch: 46, Training progress: 76.73% [300/391], Loss: 0.08752961456775665
+Train Epoch: 46, Training progress: 99.74% [390/391], Loss: 0.03398404270410538
+Epoch 46, Time 206.44221377372742, LR: 0.010000000000000002, Loss: 0.03398404270410538, Training nat acc: 98.97200000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.02, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9709525108337402, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 47, Training progress: 0.0% [0/391], Loss: 0.027057845145463943
+Train Epoch: 47, Training progress: 25.58% [100/391], Loss: 0.023592103272676468
+Train Epoch: 47, Training progress: 51.15% [200/391], Loss: 0.02986459620296955
+Train Epoch: 47, Training progress: 76.73% [300/391], Loss: 0.05881122499704361
+Train Epoch: 47, Training progress: 99.74% [390/391], Loss: 0.026823176071047783
+Epoch 47, Time 206.51763558387756, LR: 0.010000000000000002, Loss: 0.026823176071047783, Training nat acc: 99.076, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.15, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9714252352714539, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 48, Training progress: 0.0% [0/391], Loss: 0.048987917602062225
+Train Epoch: 48, Training progress: 25.58% [100/391], Loss: 0.05413024127483368
+Train Epoch: 48, Training progress: 51.15% [200/391], Loss: 0.06404714286327362
+Train Epoch: 48, Training progress: 76.73% [300/391], Loss: 0.06777060031890869
+Train Epoch: 48, Training progress: 99.74% [390/391], Loss: 0.08522683382034302
+Epoch 48, Time 206.2960479259491, LR: 0.010000000000000002, Loss: 0.08522683382034302, Training nat acc: 99.28, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.21000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9716789126396179, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 49, Training progress: 0.0% [0/391], Loss: 0.034072574228048325
+Train Epoch: 49, Training progress: 25.58% [100/391], Loss: 0.013277580961585045
+Train Epoch: 49, Training progress: 51.15% [200/391], Loss: 0.020971039310097694
+Train Epoch: 49, Training progress: 76.73% [300/391], Loss: 0.05028144642710686
+Train Epoch: 49, Training progress: 99.74% [390/391], Loss: 0.038859475404024124
+Epoch 49, Time 206.42467141151428, LR: 0.010000000000000002, Loss: 0.038859475404024124, Training nat acc: 99.318, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.23, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9734764099121094, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 50, Training progress: 0.0% [0/391], Loss: 0.01920672319829464
+Train Epoch: 50, Training progress: 25.58% [100/391], Loss: 0.023850418627262115
+Train Epoch: 50, Training progress: 51.15% [200/391], Loss: 0.034977786242961884
+Train Epoch: 50, Training progress: 76.73% [300/391], Loss: 0.02723757177591324
+Train Epoch: 50, Training progress: 99.74% [390/391], Loss: 0.054749537259340286
+Epoch 50, Time 206.2597324848175, LR: 0.010000000000000002, Loss: 0.054749537259340286, Training nat acc: 99.42800000000001, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.32000000000001, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.974007785320282, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 51, Training progress: 0.0% [0/391], Loss: 0.0184493288397789
+Train Epoch: 51, Training progress: 25.58% [100/391], Loss: 0.013766664080321789
+Train Epoch: 51, Training progress: 51.15% [200/391], Loss: 0.04140179604291916
+Train Epoch: 51, Training progress: 76.73% [300/391], Loss: 0.03413988649845123
+Train Epoch: 51, Training progress: 99.74% [390/391], Loss: 0.01894451677799225
+Epoch 51, Time 206.07919096946716, LR: 0.010000000000000002, Loss: 0.01894451677799225, Training nat acc: 99.478, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.23, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9748074412345886, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 52, Training progress: 0.0% [0/391], Loss: 0.010061838664114475
+Train Epoch: 52, Training progress: 25.58% [100/391], Loss: 0.05673877149820328
+Train Epoch: 52, Training progress: 51.15% [200/391], Loss: 0.01946353167295456
+Train Epoch: 52, Training progress: 76.73% [300/391], Loss: 0.023788195103406906
+Train Epoch: 52, Training progress: 99.74% [390/391], Loss: 0.01939423196017742
+Epoch 52, Time 206.01429772377014, LR: 0.010000000000000002, Loss: 0.01939423196017742, Training nat acc: 99.56, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.17999999999999, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.975229024887085, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 53, Training progress: 0.0% [0/391], Loss: 0.016313739120960236
+Train Epoch: 53, Training progress: 25.58% [100/391], Loss: 0.04826071113348007
+Train Epoch: 53, Training progress: 51.15% [200/391], Loss: 0.02822849527001381
+Train Epoch: 53, Training progress: 76.73% [300/391], Loss: 0.009247289039194584
+Train Epoch: 53, Training progress: 99.74% [390/391], Loss: 0.09973598271608353
+Epoch 53, Time 206.21705508232117, LR: 0.010000000000000002, Loss: 0.09973598271608353, Training nat acc: 99.63, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.34, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9751595258712769, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 54, Training progress: 0.0% [0/391], Loss: 0.018149923533201218
+Train Epoch: 54, Training progress: 25.58% [100/391], Loss: 0.030905868858098984
+Train Epoch: 54, Training progress: 51.15% [200/391], Loss: 0.01777358166873455
+Train Epoch: 54, Training progress: 76.73% [300/391], Loss: 0.021491434425115585
+Train Epoch: 54, Training progress: 99.74% [390/391], Loss: 0.04238997399806976
+Epoch 54, Time 206.09104752540588, LR: 0.010000000000000002, Loss: 0.04238997399806976, Training nat acc: 99.64, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.28, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.976350724697113, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 55, Training progress: 0.0% [0/391], Loss: 0.031220508739352226
+Train Epoch: 55, Training progress: 25.58% [100/391], Loss: 0.016033418476581573
+Train Epoch: 55, Training progress: 51.15% [200/391], Loss: 0.012357097119092941
+Train Epoch: 55, Training progress: 76.73% [300/391], Loss: 0.016539663076400757
+Train Epoch: 55, Training progress: 99.74% [390/391], Loss: 0.04865139722824097
+Epoch 55, Time 206.264794588089, LR: 0.010000000000000002, Loss: 0.04865139722824097, Training nat acc: 99.726, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.33, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9767880439758301, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 56, Training progress: 0.0% [0/391], Loss: 0.021423395723104477
+Train Epoch: 56, Training progress: 25.58% [100/391], Loss: 0.004956396296620369
+Train Epoch: 56, Training progress: 51.15% [200/391], Loss: 0.01435316726565361
+Train Epoch: 56, Training progress: 76.73% [300/391], Loss: 0.004929913207888603
+Train Epoch: 56, Training progress: 99.74% [390/391], Loss: 0.015010753646492958
+Epoch 56, Time 206.19729113578796, LR: 0.010000000000000002, Loss: 0.015010753646492958, Training nat acc: 99.7, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.35, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9772092700004578, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 57, Training progress: 0.0% [0/391], Loss: 0.009922966361045837
+Train Epoch: 57, Training progress: 25.58% [100/391], Loss: 0.01707708090543747
+Train Epoch: 57, Training progress: 51.15% [200/391], Loss: 0.012367580085992813
+Train Epoch: 57, Training progress: 76.73% [300/391], Loss: 0.010591605678200722
+Train Epoch: 57, Training progress: 99.74% [390/391], Loss: 0.022634606808423996
+Epoch 57, Time 206.5392587184906, LR: 0.010000000000000002, Loss: 0.022634606808423996, Training nat acc: 99.766, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.28, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9782347679138184, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 58, Training progress: 0.0% [0/391], Loss: 0.02916710078716278
+Train Epoch: 58, Training progress: 25.58% [100/391], Loss: 0.011524280533194542
+Train Epoch: 58, Training progress: 51.15% [200/391], Loss: 0.03662661835551262
+Train Epoch: 58, Training progress: 76.73% [300/391], Loss: 0.04951466619968414
+Train Epoch: 58, Training progress: 99.74% [390/391], Loss: 0.011019094847142696
+Epoch 58, Time 206.5037019252777, LR: 0.010000000000000002, Loss: 0.011019094847142696, Training nat acc: 99.774, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.17999999999999, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9788097143173218, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 59, Training progress: 0.0% [0/391], Loss: 0.016353048384189606
+Train Epoch: 59, Training progress: 25.58% [100/391], Loss: 0.010299009270966053
+Train Epoch: 59, Training progress: 51.15% [200/391], Loss: 0.012373257428407669
+Train Epoch: 59, Training progress: 76.73% [300/391], Loss: 0.016851823776960373
+Train Epoch: 59, Training progress: 99.74% [390/391], Loss: 0.05405799299478531
+Epoch 59, Time 206.62315702438354, LR: 0.010000000000000002, Loss: 0.05405799299478531, Training nat acc: 99.756, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.28, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9788764715194702, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
+Train Epoch: 60, Training progress: 0.0% [0/391], Loss: 0.012075800448656082
+Train Epoch: 60, Training progress: 25.58% [100/391], Loss: 0.020215174183249474
+Train Epoch: 60, Training progress: 51.15% [200/391], Loss: 0.009126052260398865
+Train Epoch: 60, Training progress: 76.73% [300/391], Loss: 0.009237455204129219
+Train Epoch: 60, Training progress: 99.74% [390/391], Loss: 0.042557138949632645
+Epoch 60, Time 206.69376468658447, LR: 0.010000000000000002, Loss: 0.042557138949632645, Training nat acc: 99.822, train_nat_max_in_v: 0, train_nat_max_in_v_corr: 0, 
+test nat acc: 92.39, test_nat_max_in_v: 0, test_nat_max_in_v_corr: 0, msc: 0.9790804982185364, msc_v: 0.0, std_corr_v_conf: 0.0, mean_corr_v_conf: 0.0
+================================================================
