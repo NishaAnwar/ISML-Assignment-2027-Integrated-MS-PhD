@@ -12,8 +12,8 @@ analysis for the five-part assignment based on the VS labels paper.
 | **Q1 — Shrinking** | Shrink ResNeXt-29 (width/depth) — smallest model without major accuracy loss | [ISML Assignment - 2027 Q1/Q1 (Shrinking Task)](./ISML%20Assignment%20-%202027%20Q1/Q1%20%28Shrinking%20Task%29/) |
 | **Q2** | Original ablation: does VS improve representations, or is it generic regularization? | [ISML Assignment - 2027 Q2/](./ISML%20Assignment%20-%202027%20Q1/Q2) |
 | **Q3** | Ablation on number of virtual classes (V = 5, 10, 20) | [ISML Assignment - 2027 Q3/](./ISML%20Assignment%20-%202027%20Q1/Q3) |
-| **Q4** | Deliberately break the test-time rule (include virtual classes in prediction) | [ISML Assignment - 2027 Q4](./ISML%20Assignment%20-%202027%20Q1/Q4) |
-| **Q5** | Error analysis on 20 misclassified test samples | [ISML Assignment - 2027 Q5](./ISML%20Assignment%20-%202027%20Q1/Q5) |
+| **Q4** | Deliberately break the test-time rule (include virtual classes in prediction) | [ISML Assignment - 2027 Q4/](./ISML%20Assignment%20-%202027%20Q1/Q4) |
+| **Q5** | Error analysis on 20 misclassified test samples | [ISML Assignment - 2027 Q5/](./ISML%20Assignment%20-%202027%20Q1/Q5) |
 
 Each question folder is self-contained with its own logs, plots, notebook(s),
 and a results summary file (`RESULTS_SUMMARY.md` or `RESULTS.md` — see each
